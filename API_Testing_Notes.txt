@@ -1,0 +1,7 @@
+Practiced basic API testing using Postman.
+
+Covered:
+- GET and POST requests
+- Status code validation
+- Response body verification
+- JSON format understanding
